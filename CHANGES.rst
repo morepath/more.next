@@ -1,7 +1,7 @@
 CHANGES
 =======
 
-1.0.0 (unreleased)
+1.0.0 (2026-12-06)
 ------------------
 
 - Add type annotations for tests and integrate ``mypy`` and ``pyright``.
